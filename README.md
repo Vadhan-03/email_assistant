@@ -75,4 +75,3 @@ The project is built with modularity and extensibility in mind:
 
 ---
 
-*Developed for modern support teams who value speed without sacrificing the human touch.*
