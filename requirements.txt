@@ -1,0 +1,9 @@
+streamlit>=1.28.0
+transformers
+torch
+sentencepiece
+langchain
+langchain-community
+langchain-core
+sentence-transformers
+faiss-cpu
